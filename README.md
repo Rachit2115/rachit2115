@@ -5,9 +5,9 @@
   <img src="IMG_20250112_140613080_HDR_AE.jpg" width="200px" style="border-radius:50%;" />
 </p>
 
-- 🌱 I’m currently learning **React, Node JS**
+- 🌱 I’m currently learning **Computer Architecture**
 
-- 💬 Ask me about **HTML, CSS, JS**
+- 💬 Ask me about **Java, C++**
 
 - 📫 How to reach me **rachitbsharma.dev@gmail.com**
 
